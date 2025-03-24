@@ -38,7 +38,6 @@ flowchart TD
     style A fill:#f9f,stroke:#333,stroke-width:2px
     style B fill:#f9f,stroke:#333,stroke-width:2px
     style C fill:#f9f,stroke:#333,stroke-width:2px
-    style E fill:#bbf,stroke:#333,stroke-width:2px
     style M fill:#bfb,stroke:#333,stroke-width:2px
 ```
 
