@@ -16,12 +16,8 @@ flowchart TD
     
     subgraph Processing Pipeline
         D[PDF to Image Converter]
-        E[OMRChecker Core]
         F[Image Preprocessor]
-        G[Corner Marker Detector]
-        H[Bubble Detector]
-        I[Answer Extractor]
-        J[Score Calculator]
+        G[OMRChecker]
         K[Result Generator]
     end
     
@@ -32,13 +28,9 @@ flowchart TD
     
     A --> D
     D --> F
-    B --> E
-    E --> F
+    B --> F
     F --> G
-    G --> H
-    H --> I
-    I --> J
-    J --> K
+    G --> K
     K --> M
     K --> L
     C --> L
